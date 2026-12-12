@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phonontrap"
+version = "0.1.0"
+description = "Copper phonon-trap layouts for qubit chips, scored by surface-code logical failure after radiation impacts"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "soumitri27"}]
+dependencies = ["numpy>=2.4", "scipy>=1.17", "matplotlib>=3.10", "stim==1.16.0", "pymatching==2.4.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=9"]
+
+[project.scripts]
+phonontrap = "phonontrap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phonontrap*"]
+
+[tool.setuptools.package-data]
+"phonontrap.presets" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

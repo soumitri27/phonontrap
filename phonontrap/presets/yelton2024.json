@@ -1,0 +1,21 @@
+{
+  "name": "yelton2024",
+  "description": "Yelton et al. 2024 (arXiv:2402.15471): 8 mm Si die with a Nb ground plane; back face bare, or 10 um Cu islands at 64 % as the design film. Qubits at the two positions of Yelton Fig. 8. Used by V2 and V3.",
+  "extends": "baity2026",
+  "die_size": {"value": [8, 8], "unit": "mm", "source": "Yelton Sec. II: 8 mm x 8 mm Si substrate of 525 um thickness"},
+  "thickness": {"value": 525, "unit": "um", "source": "Yelton Sec. II"},
+  "top_films": [
+    {"material": {"value": "Nb", "unit": null, "source": "Yelton Sec. II: the top is modelled as a continuous film of the ground-plane Nb"},
+     "thickness": {"value": 55, "unit": "nm", "source": "Iaia Methods: 55 nm Nb on the non-Cu chip, which is one of Yelton's devices (Yelton Sec. II); Nb absorbs nothing at the band energy, so this has no effect"},
+     "coverage": {"value": 0.99, "unit": "1", "source": "Yelton Sec. II: about 99 % of the device layer is ground plane"}}
+  ],
+  "electrode_size": {"value": [5, 1], "unit": "um", "source": "Yelton Sec. II: 5 x 1 um^2 junction electrodes (their simulated 10 x 10 um^2 patches are scaled by 20)"},
+  "electrode_thickness": {"value": 0.12, "unit": "um", "source": "Yelton Sec. II: electrode volume 1 x 5 x 0.12 um^3"},
+  "electrode_gap": {"value": 191, "unit": "ueV", "source": "Yelton Sec. II: junction electrode gap 191 ueV, the mean of its two Al films (Delta_bulk = 180 ueV plus 600 ueV nm / thickness)"},
+  "n_cp": {"value": 4e6, "unit": "um^-3", "source": "Yelton Sec. II: n_cp = 4 x 10^6 um^-3"},
+  "s": {"value": 0.05, "unit": "1/us", "source": "Yelton Sec. II and App. D: a typical trapping rate of 5 x 10^-2 us^-1"},
+  "r": {"value": 0.1, "unit": "1/ns", "source": "Yelton Sec. II: fixed recombination rate r = 1/(10 ns)"},
+  "f_q": {"value": 5, "unit": "GHz", "source": "Yelton Sec. IV: omega01 / 2 pi = 5 GHz for T1^qp"},
+  "impact_energy": {"value": 100, "unit": "keV", "source": "Yelton Sec. IV: a deposition energy of 100 keV"},
+  "qubits": {"value": [[4.4, 4.2], [7.8, 4.2]], "unit": "mm", "source": "Yelton Sec. IV, Fig. 8: near qubit (x = 400 um, y = 200 um) and far qubit (x = 3800 um, y = 200 um) from the chip centre, stored shifted by +4 mm; given in the text, so exact"}
+}

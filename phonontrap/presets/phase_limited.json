@@ -1,0 +1,10 @@
+{
+  "name": "phase_limited",
+  "description": "baity2026 with gap-engineered qubits after Kurilovich et al. 2025 (arXiv:2506.18228): quasiparticles cannot tunnel, so they cause no T1 errors, and the burst acts only through the frequency shift.",
+  "extends": "baity2026",
+  "t1_coupling": {"value": false, "unit": null, "source": "Kurilovich: gap engineering stops quasiparticle tunnelling, so there is no T1 coupling"},
+  "s": {"value": 0, "unit": "1/us", "source": "Kurilovich Eq. 2: dx/dt = -r x^2, with no trapping term"},
+  "r": {"value": 0.011363636363636364, "unit": "1/ns", "source": "Kurilovich: r = 1/(88 +/- 12 ns), combining qubits and bursts"},
+  "a_shift": {"value": 0.77, "unit": "1", "source": "Kurilovich Eq. 1 and App. G: a = 0.77"},
+  "f_q": {"value": 6.2, "unit": "GHz", "source": "chosen here inside Kurilovich's operating band of 5.9 to 6.5 GHz"}
+}

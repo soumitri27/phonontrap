@@ -1,0 +1,29 @@
+{
+  "name": "bargerbos2023",
+  "description": "Bargerbos et al. 2023 (arXiv:2207.12754): 6 mm Si die with a NbTiN ground plane, 200 nm Al traps over most of the left half (the design film on the top face), four nanowire qubits and a phonon injector at the top centre. The back is glued to a copper block (plan decision 4). Used by V4.",
+  "extends": "baity2026",
+  "die_size": {"value": [6, 6], "unit": "mm", "source": "Bargerbos Supp. I.2: the chip is diced into 6 x 6 mm^2"},
+  "thickness": {"value": 525, "unit": "um", "source": "Bargerbos Sec. II: 525 um thick high-resistivity silicon"},
+  "top_films": [
+    {"material": {"value": "NbTiN", "unit": null, "source": "Bargerbos Sec. II: NbTiN everywhere the Al traps are not"},
+     "thickness": {"value": 20, "unit": "nm", "source": "Bargerbos Sec. II: 20 nm sputtered NbTiN"},
+     "coverage": {"value": 1.0, "unit": "1", "source": "chosen here: NbTiN (gap at least 1500 ueV) absorbs nothing at the band energy, so its coverage has no effect"}}
+  ],
+  "back_films": [
+    {"material": {"value": "Cu", "unit": null, "source": "plan decision 4: Bargerbos Sec. II glued the full back side to a solid copper block with silver epoxy, modelled as bulk copper"},
+     "thickness": {"value": 1, "unit": "mm", "source": "chosen here: any copper thicker than about 10 um absorbs P = p_abs = 0.736 per hit"},
+     "coverage": {"value": 1.0, "unit": "1", "source": "Bargerbos Sec. II: the full back side"}}
+  ],
+  "design_face": {"value": "top", "unit": null, "source": "chosen here: the Al traps are the film with a coverage map"},
+  "design_material": {"value": "Al", "unit": null, "source": "Bargerbos Sec. II: Al phonon traps in the ground plane"},
+  "design_thickness": {"value": 200, "unit": "nm", "source": "Bargerbos Sec. II: 200 nm thick Al"},
+  "film_gaps": {"Al": {"value": 180, "unit": "ueV", "source": "Bargerbos Sec. II: Delta_trap = 180 ueV"}},
+  "trap_coverage": {"value": 0.648, "unit": "1", "source": "Bargerbos Fig. 1(a): Al (red) pixels cover 64.8 % of the left half, x < 3 mm, and none of the right half"},
+  "keepout_radius": {"value": 340, "unit": "um", "source": "Bargerbos Sec. II: 290 um of NbTiN around every qubit island; Fig. 1(a): the nearest Al is 12 px = 0.34 mm from each Al-side qubit box centre (+/- 0.03 mm)"},
+  "electrode_size": {"value": [5, 1], "unit": "um", "source": "chosen here: Yelton's electrode (Sec. II); V4 is a ratio between two identical electrodes, so their size cancels to first order"},
+  "electrode_thickness": {"value": 0.12, "unit": "um", "source": "chosen here, as electrode_size"},
+  "electrode_gap": {"value": 270, "unit": "ueV", "source": "Bargerbos Sec. II: nanowire junction gap Delta_nw = 270 ueV"},
+  "band_energy": {"value": 540, "unit": "ueV", "source": "design (spec V4): 2 Delta_nw"},
+  "qubits": {"value": [[1.334, 4.683], [4.666, 4.683], [1.334, 1.317], [4.666, 1.317]], "unit": "mm", "source": "Bargerbos Fig. 1(a): centres of the dashed qubit boxes in the order Near_Al, Near_NbTiN, Far_Al, Far_NbTiN, symmetrised about the die centre (the pixel asymmetry is 1 px = 0.03 mm), scale 35.42 px/mm fitted to the stated 1.8 and 4.4 mm from the injector (the scale bar gives 33.5 px/mm); distances within 0.05 mm of 1.8 and 4.4 mm, absolute position +/- 0.15 mm"},
+  "injector": {"value": [3.0, 5.386], "unit": "mm", "source": "Bargerbos Fig. 1(a): the operating (top) injector junction, turquoise box, on the vertical centre line; read as the qubits, +/- 0.15 mm"}
+}

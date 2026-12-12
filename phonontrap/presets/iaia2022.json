@@ -1,0 +1,21 @@
+{
+  "name": "iaia2022",
+  "description": "Iaia et al. 2022 (arXiv:2203.06586): 8 mm Si die with a Nb ground plane and qubits Q_A, Q_B, Q_C; the non-Cu chip is bare on the back, the Cu chip has 10 um Cu islands at 64 % as the design film. Each chip has its own injector junction. Used by V0 and V1.",
+  "extends": "baity2026",
+  "die_size": {"value": [8, 8], "unit": "mm", "source": "Iaia Supp. Note 2: chips are (8 mm)^2"},
+  "thickness": {"value": 525, "unit": "um", "source": "Iaia Results: d = 0.525 mm"},
+  "top_films": [
+    {"material": {"value": "Nb", "unit": null, "source": "Iaia Methods: Nb ground plane, feedline, resonators and qubit islands"},
+     "thickness": {"value": 55, "unit": "nm", "source": "Iaia Methods: 55 nm Nb on the non-Cu chip (80 nm on the Cu chip); Nb absorbs nothing at the band energy, so this has no effect"},
+     "coverage": {"value": 0.99, "unit": "1", "source": "Yelton Sec. II for the same devices: about 99 % of the device layer is ground plane"}}
+  ],
+  "electrode_size": {"value": [5, 1], "unit": "um", "source": "chosen here: as yelton2024 (Yelton Sec. II), whose non-Cu-A and 10 um Cu devices are Iaia's chips"},
+  "electrode_thickness": {"value": 0.12, "unit": "um", "source": "Iaia Methods: bottom and top junction electrodes 40 and 80 nm thick"},
+  "electrode_gap": {"value": 191, "unit": "ueV", "source": "Yelton Sec. II: 191 ueV for these electrodes (180 ueV + 600 ueV nm / thickness, averaged over the 40 and 80 nm films)"},
+  "n_cp": {"value": 4e6, "unit": "um^-3", "source": "Yelton Sec. II: n_cp = 4 x 10^6 um^-3"},
+  "s": {"value": 0.05, "unit": "1/us", "source": "Yelton Sec. II and App. D: a typical trapping rate of 5 x 10^-2 us^-1 on these devices"},
+  "r": {"value": 0.1, "unit": "1/ns", "source": "Yelton Sec. II: r = 1/(10 ns)"},
+  "qubits": {"value": [[1.595, 1.788], [4.423, 6.226], [3.614, 1.787]], "unit": "mm", "source": "Iaia Supp. Fig. 1(a): centres of the Q_A, Q_B and Q_C boxes, scale 62.45 px/mm (scale bar 62 px), die centre at the feedline row and the symmetric edge launchers, then adjusted by at most 20 um so that all nine distances labelled in panels (g) to (i) hold within 0.01 mm; absolute position on the die +/- 0.1 mm"},
+  "injector": {"value": [7.486, 2.499], "unit": "mm", "source": "Iaia Supp. Fig. 1(a, g): junction used to inject the non-Cu chip (red box), read and adjusted as the qubits; +/- 0.1 mm"},
+  "injector_cu": {"value": [0.471, 5.602], "unit": "mm", "source": "Iaia Supp. Fig. 1(a, h): junction used to inject the Cu chip (blue), read and adjusted as the qubits; +/- 0.1 mm"}
+}

@@ -1,0 +1,14 @@
+check,value,low,high,note
+decoded baseline P_L over the window,0.11266413330000002,,,"Protocol I, 200000 shots per basis, 766 rounds"
+the saved fit's baseline P_L over the window,0.014806144978212643,,,F at baseline noise composed by Eq. 6
+"decoded baseline eps per round, Z",0.000145054963413771,,,Eq. 6 inverted
+"the saved fit's baseline eps per round, Z",1.7467269011367294e-05,,,F at baseline noise
+"decoded baseline eps per round, X",1.9155262828418618e-05,,,Eq. 6 inverted
+"the saved fit's baseline eps per round, X",2.1247009391454134e-06,,,F at baseline noise
+saturated layouts,8,,,none; uniform 0.05; family 0.05; logical 0.05; energy 0.05; uniform 0.1; family 0.1; energy 0.1
+mean P_L over the saturated layouts,0.74956091796875,,,a fully random logical qubit gives 0.75
+p_imp of a fully random logical qubit,0.8227173384818897,,,(0.75 - P_b) / (1 - 2 P_b)
+variance of the saturated layouts' p_imp over binomial shot noise,0.9821470205443568,,,1 when they differ only by shot noise
+Spearman of the saved fit within the saturated layouts,0.024812038084978054,,,
+exact ranking against redrawn shots: all layouts,0.8441313126733637,0.8304122629308364,0.8568812166539399,"200 draws, 2.5 and 97.5 percentiles"
+exact ranking against redrawn shots: unsaturated layouts,0.9843394511486869,0.9821423735688251,0.9861877332743979,"200 draws, 2.5 and 97.5 percentiles"

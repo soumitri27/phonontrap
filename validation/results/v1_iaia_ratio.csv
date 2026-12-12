@@ -1,0 +1,19 @@
+D_factor,role,comparison,injector,qubit,distance_mm,ratio,pass_min,pass
+0.65,verdict,same chip,injector,Q_A,5.933751090162107,9803.476065265626,20,True
+0.65,verdict,same chip,injector_cu,Q_A,3.976175549444466,1018.5753119341565,20,True
+0.65,reported,as measured,injector over injector_cu,Q_A,,967.6781030318137,20,True
+0.65,verdict,same chip,injector,Q_B,4.824157750322847,3088.2048141775904,20,True
+0.65,verdict,same chip,injector_cu,Q_B,4.0009598848276395,1117.560438145534,20,True
+0.65,reported,as measured,injector over injector_cu,Q_B,,1075.0835639784127,20,True
+0.65,verdict,same chip,injector,Q_C,3.9369185919955214,1030.2659688282924,20,True
+0.65,verdict,same chip,injector_cu,Q_C,4.94294183659893,3520.6333086677364,20,True
+0.65,reported,as measured,injector over injector_cu,Q_C,,3688.0831369101033,20,True
+0.93,reported,same chip,injector,Q_A,5.933751090162107,3970.102858687325,20,True
+0.93,reported,same chip,injector_cu,Q_A,3.976175549444466,609.7463362051105,20,True
+0.93,reported,as measured,injector over injector_cu,Q_A,,587.7834946961287,20,True
+0.93,reported,same chip,injector,Q_B,4.824157750322847,1569.1918858585218,20,True
+0.93,reported,same chip,injector_cu,Q_B,4.0009598848276395,643.2344914430797,20,True
+0.93,reported,as measured,injector over injector_cu,Q_B,,625.5101426446278,20,True
+0.93,reported,same chip,injector,Q_C,3.9369185919955214,606.2748740631827,20,True
+0.93,reported,same chip,injector_cu,Q_C,4.94294183659893,1745.3186512230525,20,True
+0.93,reported,as measured,injector over injector_cu,Q_C,,1804.572581806864,20,True
